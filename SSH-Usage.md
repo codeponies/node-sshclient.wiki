@@ -60,4 +60,13 @@ ssh.command('echo', 'Hello!')
 
 ## Chaining Commands
 
-Some chain
+```js
+ssh.command('echo', 'Hello!')
+  .then((procResult) => {
+    console.log(procResult.stdout);
+    return ssh.command('ls', '-l');
+  }).then((procResult) => {
+    console.log(procResult.stdout);
+    ...
+  });
+```
