@@ -34,6 +34,7 @@ scp.upload('/local/path/file', '/remote/path')
     return scp.upload('local/path/file2', '/remote/path');
   }).then((procResult) => {
     console.log(procResult.exitCode);
+    ...
   });
 ```
 
