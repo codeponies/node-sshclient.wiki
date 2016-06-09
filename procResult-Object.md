@@ -17,3 +17,16 @@ A `procResult` has the following properties:
  * The result will always contain the `stdout`, `stderr`, and `exitCode` properties, but they may not be used depending on the result. You can check for an empty string to determine what results you have.
  * Generally an `exitCode` of "0" means things went well. But, you should always check the `stdout` and `stderr` in the case the call is successful, but there was a process related error.
 
+__Examples__
+
+```js
+ssh.command('echo', 'Hello!')
+  .then((procResult) => {
+    if (procResult.exitCode === 0) {
+
+    } else { //error for certain
+      console.log(procResult.exitCode);
+      console.log(procResult.stderr); //may be empty
+    }
+  });
+```
