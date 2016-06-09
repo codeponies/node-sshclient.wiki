@@ -1,4 +1,4 @@
-## SSH Api
+## SCP Api
 
 |Name|Args|Description|Returns|
 |----|----|-----------|-------|
