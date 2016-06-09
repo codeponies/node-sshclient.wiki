@@ -8,7 +8,7 @@ Creates a new __scp__ instance for file transfers.
 scp = new SCP(config);
 ```
 
-__parameters__
+__Parameters__
 
 The __scp__ constructor takes a `config` object with the following properties:
 
@@ -20,6 +20,15 @@ The __scp__ constructor takes a `config` object with the following properties:
 __Returns__
 
 A new __scp__ instance ready for file transfers.
+
+__Example__
+
+```js
+var scp = new SCP({
+  hostname: '192.168.0.100',
+  user: 'root'
+});
+```
 
 ## Uploading Files
 
