@@ -2,6 +2,8 @@
 
 #### `new` Constructor
 
+Creates a new ssh client instance to connect with.
+
 `ssh = new SSH(config)`
 
 __Parameters__
