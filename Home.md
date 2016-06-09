@@ -6,5 +6,7 @@
 
 ## TOC
 
-##### [Getting Started](Getting Started)
-  __[Installation](Getting Started#Installation)__
+__[Getting Started](Getting Started)__
+
+  1. [Installation](Getting Started#install)
+  1. [Setup](Getting Started#setup)
