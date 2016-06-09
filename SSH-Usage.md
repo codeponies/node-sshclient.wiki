@@ -77,3 +77,14 @@ ssh.command('echo', 'Hello!')
 
 Start a batch of commands asynchronously and collect the results using [Promise.all](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all).
 
+```js
+var cmd1 = ssh.command('echo', 'Hello!');
+var cmd2 = ssh.command('ls', '-l');
+var cmd3 = ssh.command('cat', '/usr/www/index.html');
+
+Promise.all([cmd1,cmd2,cmd3]).then((results) => {
+  console.log(results); //array [res1,res2,res3]
+}, (reason) => {
+  console.log(reason); //batch error
+});
+```
