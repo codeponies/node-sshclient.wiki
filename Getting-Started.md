@@ -15,7 +15,7 @@ const SCP = SSHClient.SCP;
 ## SSH Api
 
 |Name|Description|
-|----:|----------|
-|commands|Runs a shell command on the remote host.|
+|----|----------|
+|commands:|Runs a shell command on the remote host.|
 
 ## SCP Api
