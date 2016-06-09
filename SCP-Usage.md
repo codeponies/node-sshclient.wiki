@@ -73,6 +73,23 @@ scp.upload('/local/path/file', '/remote/path')
 
 ## Downloading Files
 
+#### `scp.download(remote_file_path, local_path)`
+
+Download files from the connected host.
+
+__Parameters__
+
+|Name|Type|Description|Required|
+|----|----|-----------|-------|
+|`remote_file_path`|string|Path to the remote file for downloading.|Yes|
+|`local_path`|string|The local destination path for the file.|Yes|
+
+__Returns__
+
+A [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise).
+
+__Examples__
+
 Download a single file:
 
 ```js
