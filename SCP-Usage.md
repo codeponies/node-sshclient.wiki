@@ -1,9 +1,25 @@
 ## SCP Api
 
-|Name|Args|Description|Returns|
+#### `new` Constructor
+
+Creates a new scp instance for file transfers.
+
+```js
+scp = new SCP(config);
+```
+
+__parameters__
+
+The `new` constructor takes a config object as its sole parameter with the following:
+
+|Name|Type|Description|Required|
 |----|----|-----------|-------|
-|`scp.upload`|`local_path_file`, `remote_path`|Uploads a file to the remote host.|\<Promise\>|
-|`scp.download`|`remote_path_file`, `local_path`|Downloads a file from the remote host.|\<Promise\>|
+|`hostname`|string|The host to connect the client to.|Yes|
+|`user`|string|The remote user to connect with.|Yes|
+
+__Returns__
+
+A new scp instance ready for file transfers.
 
 ## Uploading Files
 
