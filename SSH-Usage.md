@@ -4,7 +4,9 @@
 
 Creates a new ssh client instance to connect with.
 
-`ssh = new SSH(config)`
+```js
+ssh = new SSH(config)
+```
 
 __Parameters__
 
@@ -19,6 +21,16 @@ The __ssh__ constructor takes a `config` object with the following properties:
 __Returns__
 
 A new `ssh` client instance.
+
+__Example__
+
+```js
+var ssh = new SSH({
+  hostname: '192.168.0.100',
+  user: 'root',
+  port: 22
+});
+```
 
 ---
 
