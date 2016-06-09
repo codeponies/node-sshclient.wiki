@@ -34,6 +34,21 @@ var scp = new SCP({
 
 #### `scp.upload(local_file_path, remote_path)`
 
+Upload files to the connected host.
+
+__Parameters__
+
+|Name|Type|Description|Required|
+|----|----|-----------|-------|
+|`local_file_path`|string|Path to the local file for uploading.|Yes|
+|`remote_path`|string|The remote destination path for the file.|Yes|
+
+__Returns__
+
+A [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise).
+
+__Examples__
+
 Upload a single file:
 
 ```js
