@@ -14,3 +14,6 @@ A `procResult` has the following properties:
 
 ### Notes on `procResult`
 
+ * The result will always contain the `stdout`, `stderr`, and `exitCode` properties, but they may not be used depending on the result. You can check for an empty string to determine what results you have.
+ * Generally an `exitCode` of "0" means things went well. But, you should always check the `stdout` and `stderr` in the case the call is successful, but there is an error.
+
