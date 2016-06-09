@@ -1,5 +1,18 @@
 ## SSH Api
 
+#### Constructor
+
+`ssh = new SSH(connectionObj)`
+
+__Parameters__
+
+The ssh constructor takes a connectionConfig object with the following structure:
+
+|Name|Type|Description|Required|
+|`hostname`|string|The host to connect to|Yes|
+|`user`|The user for the remote connection|Yes|
+|`port`|The connection port. Default: 22|No|
+
 #### `ssh.command(cmd, args)`
 
 __Parameters__
