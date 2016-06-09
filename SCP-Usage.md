@@ -125,3 +125,17 @@ scp.download('/remote/path/file', '/local/path')
     ...
   });
 ```
+
+Batch Download Files (async):
+
+```js
+var down1 = scp.upload('remote/path/file', 'local/path');
+var down2 = scp.upload('remote/path/file2', 'local/path');
+var down3 = scp.upload('remote/path/file2', 'local/path2');
+
+Promise.all([down1,down2,down3]).then((results) => {
+  console.log(results); //array of procResults
+}, (reason) => { //batch failed
+  console.log(reason);
+});
+``` 
