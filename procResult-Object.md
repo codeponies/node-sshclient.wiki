@@ -12,5 +12,5 @@ A `procResult` has the following properties:
 
 ---
 
-### Using the `procResult`
+### Notes on `procResult`
 
