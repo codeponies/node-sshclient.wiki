@@ -22,8 +22,17 @@ __Examples__
 ```js
 ssh.command('echo', 'Hello!')
   .then((procResult) => {
-    if (procResult.exitCode === 0) {
-
+    if (procResult.exitCode === 0) { //its a trap!
+      if (procResult.stderr.length > 0) { //double check
+        console.log(procResult.stderr);
+        console.log(procResult.exitCode); //its 0, but we have an error
+      } else { //there might be something in stdout
+        if (procResult.stdout.length > 0) {
+          console.log(procResult.stdout); //success!
+        } else {
+          console.log('that was weird'); //this probably wont happen
+        }
+      }
     } else { //error for certain
       console.log(procResult.exitCode);
       console.log(procResult.stderr); //may be empty
