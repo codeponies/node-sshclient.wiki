@@ -14,14 +14,20 @@ The ssh constructor takes a `config` object with the following structure:
 |`user`|string|The user for the remote connection.|Yes|
 |`port`|number|The connection port. Default: 22|No|
 
+__Returns__
+
+A new `ssh` client instance.
+
+---
+
 #### `ssh.command(cmd, args)`
 
 __Parameters__
 
 |Name|Type|Description|Required|
 |----|----|-----------|--------|
-|`cmd`|string|The shell command to execute|Yes|
-|`args`|string|The additional command arguments|No|
+|`cmd`|string|The shell command to execute.|Yes|
+|`args`|string|The additional command arguments.|No|
 
 __Returns__
 
