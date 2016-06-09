@@ -60,6 +60,8 @@ ssh.command('echo', 'Hello!')
 
 ## Chaining Commands
 
+Issue multiple commands by chaining Promises.
+
 ```js
 ssh.command('echo', 'Hello!')
   .then((procResult) => {
