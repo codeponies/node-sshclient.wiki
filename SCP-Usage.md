@@ -60,6 +60,7 @@ scp.download('remote/path/file', 'local/path')
 
 Download multiple files by chaining Promises:
 
+```js
 scp.download('/remote/path/file', '/local/path')
   .then((procResult) => {
     console.log(procResult.exitCode);
@@ -68,3 +69,4 @@ scp.download('/remote/path/file', '/local/path')
     console.log(procResult.exitCode);
     ...
   });
+```
