@@ -10,7 +10,7 @@ scp = new SCP(config);
 
 __parameters__
 
-The `new` constructor takes a config object as its sole parameter with the following properties:
+The __scp__ constructor takes a `config` object with the following properties:
 
 |Name|Type|Description|Required|
 |----|----|-----------|-------|
