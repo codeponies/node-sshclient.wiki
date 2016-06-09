@@ -4,6 +4,10 @@
  * __sshclient-promises__ doesn't support interactivity, so you need to allow login without a password. Google "_ssh login without a password_" for more info.
  * __sshclient-promises__ is best used in a local environment to talk with your network devices.
 
+## Credits
+
+Based off the original callback based `node-sshclient` module found [here](https://github.com/sperka/node-sshclient).
+
 ## TOC
 
 __[Getting Started](Getting Started)__
