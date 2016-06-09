@@ -1,8 +1,17 @@
 ## SSH Api
 
-|Name|Args|Description|Returns|
-|----|----|-----------|-------|
-|`ssh.command`|`cmd`, `args`|Runs a shell command on the remote host.|\<Promise\>|
+#### `ssd.command(cmd, args)`
+
+__Params__
+
+|Name|Description|Required|
+|----|-----------|--------|
+|`cmd`|The shell command to execute|Yes|
+|`args`|The additional command arguments|No|
+
+__Returns__
+
+A [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise).
 
 ## Simple Commands
 
