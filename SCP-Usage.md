@@ -40,3 +40,31 @@ scp.upload('/local/path/file', '/remote/path')
 
 ## Downloading Files
 
+Set up an instance of SCP:
+
+```js
+var scp = new SCP({
+  hostname: 'x.x.x.x',
+  user: 'root'
+});
+```
+
+Download a single file:
+
+```js
+scp.download('remote/path/file', 'local/path')
+  .then((procResult) => {
+    console.log(procResult.exitCode);
+  });
+```
+
+Download multiple files by chaining Promises:
+
+scp.download('/remote/path/file', '/local/path')
+  .then((procResult) => {
+    console.log(procResult.exitCode);
+    return scp.download('remote/path/file2', '/local/path');
+  }).then((procResult) => {
+    console.log(procResult.exitCode);
+    ...
+  });
