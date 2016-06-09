@@ -8,6 +8,9 @@ var ssh = new SSH({
   user: 'root',
   port: 22
 })
+```
+
+Call a command line process:
 
 ssh.command('echo', 'Hello!')
   .then((procResult) => {
