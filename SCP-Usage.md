@@ -2,7 +2,7 @@
 
 #### `new` Constructor
 
-Creates a new scp instance for file transfers.
+Creates a new __scp__ instance for file transfers.
 
 ```js
 scp = new SCP(config);
@@ -10,7 +10,7 @@ scp = new SCP(config);
 
 __parameters__
 
-The `new` constructor takes a config object as its sole parameter with the following:
+The `new` constructor takes a config object as its sole parameter with the following properties:
 
 |Name|Type|Description|Required|
 |----|----|-----------|-------|
@@ -19,7 +19,7 @@ The `new` constructor takes a config object as its sole parameter with the follo
 
 __Returns__
 
-A new scp instance ready for file transfers.
+A new __scp__ instance ready for file transfers.
 
 ## Uploading Files
 
