@@ -7,7 +7,7 @@ npm install node-sshclient-promises --save
 ## Setup
 
 ```js
-var SSHClient = require('node-sshclient-promises);
+var SSHClient = require('node-sshclient-promises');
 const SSH = SSHClient.SSH;
 const SCP = SSHClient.SCP;
 ```
