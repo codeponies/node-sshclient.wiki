@@ -25,5 +25,17 @@ scp.upload('local/path/file', 'remote/path')
   });
 ```
 
+Upload multiple files by chaining Promises:
+
+```js
+scp.upload('/local/path/file', '/remote/path')
+  .then((procResult) => {
+    console.log(procResult.exitCode);
+    return scp.upload('local/path/file2', '/remote/path');
+  }).then((procResult) => {
+    console.log(procResult.exitCode);
+  });
+```
+
 ## Downloading Files
 
