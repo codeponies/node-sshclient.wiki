@@ -6,4 +6,4 @@
 
 ## TOC
 
-##### [Installation](Install)
+##### [Installation](Installation)
