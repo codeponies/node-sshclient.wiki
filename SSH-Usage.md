@@ -2,11 +2,11 @@
 
 #### Constructor
 
-`ssh = new SSH(connectionObj)`
+`ssh = new SSH(config)`
 
 __Parameters__
 
-The ssh constructor takes a connectionConfig object with the following structure:
+The ssh constructor takes a `config` object with the following structure:
 
 |Name|Type|Description|Required|
 |`hostname`|string|The host to connect to|Yes|
