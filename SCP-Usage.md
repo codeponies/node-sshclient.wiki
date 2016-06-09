@@ -7,5 +7,19 @@
 
 ## Uploading Files
 
+Upload a single file:
+
+```js
+var scp = new SCP({
+  hostname: 'x.x.x.x',
+  user: 'root'
+});
+
+scp.upload('local/path/file', 'remote/path')
+  .then((procResult) => {
+    console.log(procResult.exitCode);
+  });
+```
+
 ## Downloading Files
 
