@@ -6,7 +6,7 @@ Set up an instance of SSH:
 var ssh = new SSH({
   hostname: 'x.x.x.x',
   user: 'root',
-  port: 22
+  port: 22 //optional, default
 })
 ```
 
