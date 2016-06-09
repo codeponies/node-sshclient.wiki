@@ -56,8 +56,6 @@ scp.upload('/local/path/file', '/remote/path')
 
 ## Downloading Files
 
-Set up an instance of SCP:
-
 Download a single file:
 
 ```js
