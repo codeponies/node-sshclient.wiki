@@ -75,5 +75,5 @@ ssh.command('echo', 'Hello!')
 
 ## Batch Commands (async)
 
-Start a batch of commands asynchronously and collect the results using `Promise.all()`.
+Start a batch of commands asynchronously and collect the results using [Promise.all](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all).
 
