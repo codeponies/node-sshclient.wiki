@@ -9,6 +9,7 @@ __Parameters__
 The ssh constructor takes a `config` object with the following structure:
 
 |Name|Type|Description|Required|
+|----|----|-----------|--------|
 |`hostname`|string|The host to connect to|Yes|
 |`user`|string|The user for the remote connection|Yes|
 |`port`|number|The connection port. Default 22|No|
