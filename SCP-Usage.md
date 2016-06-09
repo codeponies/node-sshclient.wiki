@@ -75,8 +75,8 @@ Batch Upload Files (async):
 
 ```js
 var up1 = scp.upload('local/path/file', 'remote/path');
-var up2 = scp.upload('local/path/file2', 'remote/path);
-var up3 = scp.upload('local/path/file2, 'remote/path2);
+var up2 = scp.upload('local/path/file2', 'remote/path');
+var up3 = scp.upload('local/path/file2, 'remote/path2');
 
 Promise.all([up1,up2,up3]).then((results) => {
   console.log(results); //array of procResults
