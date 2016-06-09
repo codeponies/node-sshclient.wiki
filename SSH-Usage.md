@@ -1,6 +1,6 @@
 ## SSH Api
 
-#### `ssd.command(cmd, args)`
+#### `ssh.command(cmd, args)`
 
 __Parameters__
 
