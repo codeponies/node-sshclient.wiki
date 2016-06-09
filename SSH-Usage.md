@@ -1,3 +1,9 @@
+## SSH Api
+
+|Name|Args|Description|Returns|
+|----|----|-----------|-------|
+|`ssh.command`|`cmd`, `args`|Runs a shell command on the remote host.|\<Promise\>|
+
 ## Simple Commands
 
 Set up an instance of SSH:
