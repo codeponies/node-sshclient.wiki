@@ -58,13 +58,6 @@ scp.upload('/local/path/file', '/remote/path')
 
 Set up an instance of SCP:
 
-```js
-var scp = new SCP({
-  hostname: 'x.x.x.x',
-  user: 'root'
-});
-```
-
 Download a single file:
 
 ```js
