@@ -32,6 +32,8 @@ var scp = new SCP({
 
 ## Uploading Files
 
+#### `scp.upload(local_file_path, remote_path)`
+
 Upload a single file:
 
 ```js
