@@ -11,7 +11,7 @@ __[Getting Started](Getting Started)__
   1. [Installation](Getting Started#install)
   1. [Setup](Getting Started#setup)
 
-__[Usage](Usage)__
+__[SSH Usage](SSH Usage)__
 
-  1. [SSH Commands](Usage#sshcommands)
-  1. [SCP Downloads](Usage#scpdownloads)
+  1. [Simple Commands](SSH Usage#simple-commands)
+  1. [Chaining Commands](SSH Usage#chaining-commands)
