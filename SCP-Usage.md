@@ -134,7 +134,7 @@ var down2 = scp.upload('remote/path/file2', 'local/path');
 var down3 = scp.upload('remote/path/file2', 'local/path2');
 
 Promise.all([down1,down2,down3]).then((results) => {
-  console.log(results); //array of procResults
+  console.log(results); //array [procRes1,procRes2,procRes3]
 }, (reason) => { //batch failed
   console.log(reason);
 });
