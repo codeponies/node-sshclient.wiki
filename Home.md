@@ -6,7 +6,7 @@
 
 ## Credits
 
-Based off the original callback based `node-sshclient` module found [here](https://github.com/sperka/node-sshclient).
+Extended from the original callback based `node-sshclient` module found [here](https://github.com/sperka/node-sshclient).
 
 ## TOC
 
