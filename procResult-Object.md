@@ -30,7 +30,7 @@ ssh.command('echo', 'Hello!')
         if (procResult.stdout.length > 0) {
           console.log(procResult.stdout); //success!
         } else {
-          console.log('that was weird'); //this probably wont happen
+          console.log('this is awkward'); //this probably wont happen
         }
       }
     } else { //error for certain
