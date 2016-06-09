@@ -12,6 +12,7 @@ var ssh = new SSH({
 
 Call a command line process:
 
+```js
 ssh.command('echo', 'Hello!')
   .then((procResult) => {
     console.log(procResult.stdout);
