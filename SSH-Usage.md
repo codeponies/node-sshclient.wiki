@@ -22,6 +22,8 @@ A new `ssh` client instance.
 
 #### `ssh.command(cmd, args)`
 
+Executes a shell command on the remote host.
+
 __Parameters__
 
 |Name|Type|Description|Required|
