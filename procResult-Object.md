@@ -22,7 +22,7 @@ __Consider the following:__
 ```js
 ssh.command('echo', 'Hello!')
   .then((procResult) => {
-    if (procResult.exitCode === 0) { //its a trap!
+    if (procResult.exitCode === 0) { //it might be a trap!
       if (procResult.stderr.length > 0) { //double check
         console.log(procResult.stderr);
         console.log(procResult.exitCode); //its 0, but we have an error
