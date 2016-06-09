@@ -2,12 +2,12 @@
 
 #### `ssd.command(cmd, args)`
 
-__Params__
+__Parameters__
 
-|Name|Description|Required|
-|----|-----------|--------|
-|`cmd`|The shell command to execute|Yes|
-|`args`|The additional command arguments|No|
+|Name|Type|Description|Required|
+|----|----|-----------|--------|
+|`cmd`|string|The shell command to execute|Yes|
+|`args`|string|The additional command arguments|No|
 
 __Returns__
 
