@@ -7,3 +7,4 @@
 ## TOC
 
 ##### [Getting Started](Getting Started)
+  __[Installation](Getting Started#Installation)__
