@@ -10,5 +10,7 @@ A `procResult` has the following properties:
 |`stderr`|string|Any error generated from the call.|
 |`exitCode`|number|An exit code mostly used in SCP results.|
 
-## Using the `procResult`
+---
+
+### Using the `procResult`
 
