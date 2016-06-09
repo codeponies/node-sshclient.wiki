@@ -8,7 +8,7 @@ Creates a new ssh client instance to connect with.
 
 __Parameters__
 
-The ssh constructor takes a `config` object with the following structure:
+The __ssh__ constructor takes a `config` object with the following properties:
 
 |Name|Type|Description|Required|
 |----|----|-----------|--------|
