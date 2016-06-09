@@ -1,1 +1,1 @@
-&copy; 2016 codeponies | :horse: code like the wind.
+&copy; 2016 codeponies | code like the wind. 💨 
